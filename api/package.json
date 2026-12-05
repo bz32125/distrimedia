@@ -1,0 +1,14 @@
+{
+  "name": "distrimedia-api",
+  "version": "0.1.0",
+  "description": "DistriMedia REST API (auth, upload, credits, job status)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "express": "^5.1.0",
+    "pg": "^8.13.1"
+  }
+}
