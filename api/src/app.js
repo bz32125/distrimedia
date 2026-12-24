@@ -1,6 +1,8 @@
 // Express application: middleware + routes. Kept separate from index.js so it is easy to test.
 const express = require('express');
 const healthRoutes = require('./routes/health');
+const authRoutes = require('./routes/auth');
+const userRoutes = require('./routes/users');
 
 const app = express();
 app.use(express.json());
@@ -10,6 +12,8 @@ app.get('/', (req, res) => {
 });
 
 app.use(healthRoutes);
+app.use('/auth', authRoutes);
+app.use(userRoutes);
 
 // Unknown route -> 404
 app.use((req, res) => {
